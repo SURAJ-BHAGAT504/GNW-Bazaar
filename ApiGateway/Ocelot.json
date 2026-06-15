@@ -5,7 +5,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -18,7 +18,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -37,7 +37,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -50,7 +50,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -64,7 +64,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -77,7 +77,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -96,7 +96,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -109,7 +109,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -122,7 +122,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -135,7 +135,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -148,7 +148,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -167,7 +167,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -180,7 +180,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -193,7 +193,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -206,7 +206,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -219,7 +219,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -238,7 +238,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -251,7 +251,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -270,7 +270,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -283,7 +283,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -302,7 +302,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -316,7 +316,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -329,7 +329,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -348,7 +348,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -361,7 +361,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -375,7 +375,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -388,7 +388,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -407,7 +407,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -426,7 +426,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -439,7 +439,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -453,7 +453,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -466,7 +466,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -479,7 +479,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -492,7 +492,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -505,7 +505,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -519,7 +519,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site5.qtempurl.com",
+          "Host": "otpapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -532,7 +532,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site5.qtempurl.com",
+          "Host": "otpapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -545,7 +545,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site3.qtempurl.com",
+          "Host": "signupandloginapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -564,7 +564,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -577,7 +577,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site4.qtempurl.com",
+          "Host": "healthcareapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -590,7 +590,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
@@ -603,7 +603,7 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "gnwbazaar-002-site6.qtempurl.com",
+          "Host": "clientsapi.gnwbazaar.in",
           "Port": 80
         }
       ],
