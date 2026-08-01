@@ -5,605 +5,499 @@
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_HealthCare_Category",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/HealthCareCategory/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_HealthCare_Category/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/HealthCareCategory/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_HealthCare_Category",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/HealthCareCategory/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_HealthCare_Category",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
-    //
     {
       "DownstreamPathTemplate": "/Doctor/GetAll",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_Doctor",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Doctor/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_Doctor/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Doctor/GetByCategoryId?CategoryId={CategoryId}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_Doctor_By_Category/{CategoryId}",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Doctor/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_Doctor",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Doctor/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_Doctor",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Client/GetAll",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_Client",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Client/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_Client/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Client/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_Client",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Client/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_Client",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/GetAll",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_Sponsor",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/GetByAdmin",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetByAdmin_Sponsor",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_Sponsor/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/GetByEmail?email={email}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetByEmail_Sponsor/{email}",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/GetSponsorsByCategoryMaster?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetByCategoryMaster_Sponsor/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_Sponsor",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/RecordFrequency?sponsorId={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/UpdateFrequency_Sponsor/{id}",
-      "UpstreamHttpMethod": [ "Post" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "sponsorId",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Sponsor/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_Sponsor",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
-    //
     {
       "DownstreamPathTemplate": "/CategoryMaster/GetAll",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_CategoryMaster",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/CategoryMaster/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_CategoryMaster/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/CategoryMaster/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_CategoryMaster",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/CategoryMaster/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_CategoryMaster",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
-    //
     {
       "DownstreamPathTemplate": "/SubCategoryMaster/GetAll",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GetAll_SubCategoryMaster",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SubCategoryMaster/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_SubCategoryMaster/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SubCategoryMaster/GetByMasterCategory?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_SubCategoryMasterByCategoryMaster/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SubCategoryMaster/Create",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Create_SubCategoryMaster",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SubCategoryMaster/Update",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Update_SubCategoryMaster",
       "UpstreamHttpMethod": [ "Put" ]
     },
-    //
-    //
     {
       "DownstreamPathTemplate": "/SignUpAndLogin/SignUp",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_SignUp",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SignUpAndLogin/Login",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_Login",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SignUpAndLogin/RefreshToken",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_RefreshToken",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SignUpAndLogin/Logout",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_Logout",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SignUpAndLogin/ForgotPassword",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_ForgotPassword",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
-    //
     {
       "DownstreamPathTemplate": "/Otp/GenerateOtp",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "otpapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_GenerateOtp",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/Otp/ValidateOtp",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "otpapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/GNW_ValidateOtp",
       "UpstreamHttpMethod": [ "Post" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/User/Get?id={id}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "signupandloginapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/Get_User/{id}",
-      "UpstreamHttpMethod": [ "Get" ],
-      "UpstreamQueryStrings": [
-        {
-          "Name": "id",
-          "Values": [ "{id}" ]
-        }
-      ]
+      "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/DoctorImage/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/DoctorImage/{everything}",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/ClinicImage/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "healthcareapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/ClinicImage/{everything}",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/SponsorImage/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],
       "UpstreamPathTemplate": "/SponsorImage/{everything}",
       "UpstreamHttpMethod": [ "Get" ]
     },
-    //
     {
       "DownstreamPathTemplate": "/ClientImage/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
-          "Host": "clientsapi.gnwbazaar.in",
+          "Host": "localhost",
           "Port": 80
         }
       ],

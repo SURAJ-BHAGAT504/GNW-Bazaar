@@ -11,7 +11,7 @@ namespace GNW_Bazaar.Controllers
     public class CategoryMasterController(IMasterDataService<CategoryMasterDto> categoryMasterService) : ControllerBase
     {
         [HttpGet]
-        [Authorize]
+        //[Authorize]
         public async Task<IActionResult> GetAll()
         {
             try

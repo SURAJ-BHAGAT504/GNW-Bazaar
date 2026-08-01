@@ -53,7 +53,7 @@ namespace GNW_Bazaar.Controllers
         }
 
         [HttpPost]
-        [Authorize]
+        //[Authorize]
         public async Task<IActionResult> Create([FromForm] DoctorDto doctorDto)
         {
             try
