@@ -94,7 +94,7 @@ namespace GNW_Bazaar.Core.Services
             {
                 var sponsors = await sponsorClient.Get();
 
-                var allowedTypes = new[] { "TOP BANNER", "LOWER BANNER" };
+                var allowedTypes = new[] { "TOP BANNER", "LOWER BANNER", "FLASH SCREEN" };
 
                 var activeSponsors = sponsors
                     .Where(s => DateTime.Now >= s.StartDate &&
